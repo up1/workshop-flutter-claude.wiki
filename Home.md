@@ -22,6 +22,9 @@ $claude plugin marketplace list
 ## 4. Install [Figma MCP](https://www.figma.com/mcp-catalog/)
 ```
 $claude plugin install figma@claude-plugins-official
+
+
+$claude mcp add --transport http figma https://mcp.figma.com/mcp
 ```
 
 Login to Figma in Claude code
